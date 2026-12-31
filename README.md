@@ -1,12 +1,3 @@
-## 🛠️ Tecnologias utilizadas
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-![pgAdmin 4](https://img.shields.io/badge/pgAdmin-4-326690?style=for-the-badge&logo=postgresql&logoColor=white)
-
-![SQL](https://img.shields.io/badge/SQL-Database-4479A1?style=for-the-badge)
-
-
 # Biblioteca Pessoal
 
 ## Sobre o projeto
@@ -15,11 +6,13 @@ Este projeto consiste na criação e evolução de um banco de dados relacional 
 
 O desenvolvimento tem como objetivo aplicar conhecimentos de SQL e modelagem de dados utilizando PostgreSQL, desde a criação das tabelas e relacionamentos até consultas, atualizações e análises das informações armazenadas.
 
-## Tecnologias utilizadas
+## 🛠️ Tecnologias utilizadas
 
-- PostgreSQL 17
-- pgAdmin 4
-- SQL
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+![pgAdmin 4](https://img.shields.io/badge/pgAdmin-4-326690?style=for-the-badge&logo=postgresql&logoColor=white)
+
+![SQL](https://img.shields.io/badge/SQL-Database-4479A1?style=for-the-badge)
 
 ## Estrutura do banco de dados
 
