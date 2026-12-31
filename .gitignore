@@ -1,0 +1,12 @@
+# Arquivos temporários do Windows
+Thumbs.db
+Desktop.ini
+
+# Configurações de editores
+.vscode/
+.idea/
+
+# Arquivos temporários
+*.tmp
+*.log
+*.bak
