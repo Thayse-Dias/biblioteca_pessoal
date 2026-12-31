@@ -1,3 +1,12 @@
+## 🛠️ Tecnologias utilizadas
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+![pgAdmin 4](https://img.shields.io/badge/pgAdmin-4-326690?style=for-the-badge&logo=postgresql&logoColor=white)
+
+![SQL](https://img.shields.io/badge/SQL-Database-4479A1?style=for-the-badge)
+
+
 # Biblioteca Pessoal
 
 ## Sobre o projeto
